@@ -5,7 +5,7 @@ pipeline {
         stage('Git Checkout') {
             steps {
                 git branch: 'main',
-                url: 'https://github.com/USERNAME/devops-cicd-project.git'
+                url: 'https://github.com/shreyabpatil/devops-cicd-project.git'
             }
         }
 
