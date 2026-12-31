@@ -1,9 +1,159 @@
-<html>
-	<head>
-		<title>My First DevOps Project</title>
-	</head>
-	<body>
-		<h1>Welcome to DevOps CI/CD Project</h1>
-		<p>Application deployed using Jenkins and Docker</p>
-	</body>
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps CI/CD Project</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #2563eb, #0f172a);
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+
+        .status {
+            margin-top: 30px;
+            padding: 20px;
+            background: #dcfce7;
+            color: #166534;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>DevOps CI/CD Project</h1>
+        <p>Automating Application Deployment</p>
+    </header>
+
+    <section class="hero">
+        <h2>Welcome to DevOps CI/CD Project</h2>
+        <p>Application successfully deployed using Jenkins and Docker.</p>
+        <p>Building, Testing and Deploying Applications with Automation.</p>
+    </section>
+
+    <main class="container">
+        <h2 style="text-align:center; margin-bottom:25px;">
+            Technologies Used
+        </h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Git & GitHub</h3>
+                <p>Source code management and version control.</p>
+            </div>
+
+            <div class="card">
+                <h3>Jenkins</h3>
+                <p>Automated CI/CD pipeline execution.</p>
+            </div>
+
+            <div class="card">
+                <h3>Docker</h3>
+                <p>Containerization and application deployment.</p>
+            </div>
+
+            <div class="card">
+                <h3>AWS EC2</h3>
+                <p>Cloud infrastructure for hosting Jenkins and the application.</p>
+            </div>
+
+            <div class="card">
+                <h3>Nginx</h3>
+                <p>Lightweight web server delivering the application.</p>
+            </div>
+        </div>
+
+        <div class="status">
+            ✓ Application Deployment Status: Successful
+        </div>
+
+        <section style="margin-top:35px; text-align:center;">
+            <h2>CI/CD Workflow</h2>
+            <p style="margin-top:12px;">
+                Developer → GitHub → Jenkins → Docker Build →
+                Docker Container → Application Deployment
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>DevOps Learning Project | Powered by Jenkins, Docker & AWS</p>
+        <p>Automate Everything. Deploy Anywhere.</p>
+    </footer>
+
+</body>
 </html>
+```
