@@ -26,4 +26,15 @@ pipeline {
             }
         }
     }
+    post {
+        success{
+            echo 'CI/CD Pipeline executed successfully!'
+        }
+        failure{
+            echo 'CI/CD Pipeline failed!'
+        }
+        always{
+            echo 'Pipeline execution completed.'
+        }
+    }
 }
