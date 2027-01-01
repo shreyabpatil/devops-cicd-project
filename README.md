@@ -1,2 +1,7 @@
-# devops-cicd-project
-Tools used are Git, GitHub, Jenkins, Docker, Linux, AWS EC2.
+This is my first application deployed using below tools:
+1.Git
+2.GitHub
+3.Jenkins
+4.Docker
+5.Linux
+6.AWS EC2.
